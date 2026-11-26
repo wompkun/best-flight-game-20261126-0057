@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Merapi Dawn Run — 7 Legs, 24 Rings, 5 Airfields</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2c3a67; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Merapi Dawn Run: terbangkan pesawat pos melintasi Jawa di fajar hari, lewati 24 ring dan mendarat di 5 lapangan terbang"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
